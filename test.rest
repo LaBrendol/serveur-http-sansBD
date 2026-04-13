@@ -1,0 +1,14 @@
+GET http://localhost:3000/api/courses
+
+POST http://localhost:3000/api/courses
+Content-Type: application/json
+
+{
+    "title":"test.rest",
+    "teacher":"Dr jiomekong",
+    "credits": "6"
+}
+
+GET http://localhost:3000/api/courses/1
+DELETE http://localhost:3000/api/courses/1
+GET http://localhost:3000/api/courses?teacher=Dr jiomekong
